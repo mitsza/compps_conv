@@ -1,6 +1,20 @@
 # compps_conv
 Convolution CompPS Version 4.01 - new treatment of power-law/hybrid distribution added
 
+Original code:
+
+	https://heasarc.gsfc.nasa.gov/docs/software/xspec/manual/node188.html
+	
+	by Poutanen & Svensson 1996
+	
+New treatment of power-law/hybrid distribution:
+
+    Juri Poutanen
+
+Implementation of convolution version:
+
+	Michal Szanecki
+
 Compilation and usage instruction:
 
 1). Put the model files somewhere in Your home directory.
