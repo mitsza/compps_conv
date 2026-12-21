@@ -70,3 +70,12 @@ number of model parameters: 11
      (if < 0 then only black body) 
 		 
   9: cov_fac, covering factor of cold clouds; if IGEOM=\pm 4,5 then cov_fac is dummy
+  
+  10: cosmological Redshift
+  
+  11: f_sc - covering fraction:
+  	
+	0: only seed photons; 
+	
+	1: only comptonized photons.
+
