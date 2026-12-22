@@ -38,7 +38,7 @@ Michal Szanecki (2023)
 * <small>if any of <code>|gmin|</code> or <code>|gmax|<1</code> then Maxwellian electron distribution with parameter <code>Te</code></small>
 * if <code>Te=0</code> then power law electrons with parameters <code>p</code>, <code>gmin</code>, <code>gmax</code>
 * if both <code>gmin</code>,<code>gmax>=1</code> but <code>gmax<gmin</code> then cutoff Maxwellian with <code>Te</code>, <code>p</code>, <code>gmin</code> (cutoff Lorentz factor) as parameters
-* if <code>Te!=0</code>, <code>gmin</code>, <code>gmax>=1</code> then hybrid electron distribution with parameters <code>Te</code>, <code>p</code>, <code>gmin</code>, <code>gmax</code>
+* if <code>Te!=0</code>, <code>gmin</code>, <code>gmax>1</code> then hybrid electron distribution with parameters <code>Te</code>, <code>p</code>, <code>gmin</code>, <code>gmax</code>
 * **New treatment of power-law/hybrid distribution**: if <code>gmin<-1</code> then the power-law part of the distribution from <code>|gmin|</code> to <code>gmax</code> <code>~ (gamma*beta)^-p$</code> instead of <code>gamma^-p </code>
 
 5: <code>tau-y</code>
