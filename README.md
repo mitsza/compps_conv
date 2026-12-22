@@ -49,7 +49,7 @@ Michal Szanecki (2023)
 * <code>geom=0</code>: approximate treatment of radiative transfer using escape probability for a sphere (very fast method)
 * <code>geom=1</code>: slab
 * <code>geom=2</code>: cylinder
-* <code>geom=2</code>: hemisphere
+* <code>geom=3</code>: hemisphere
 * <code>geom=4,5</code>: sphere input photons at the bottom of the slab, cylinder, hemisphere or center of the sphere (or from the central plane of the slab if <code>cov_fact != 1</code>)
 * if <code>geom<0</code> then geometry defined by <code>|geom|</code> and sources of incident photons are isotropic and homogeneous
 * <code>geom=-5</code> - sphere with the source of photons distributed according to the eigen function of the diffusion equation <code>f(tau')=sin(pi\*tau'\*tau)/(pi\*tau'\*tau)</code> where <code>tau'</code> varies between 0 and <code>tau</code>. 
