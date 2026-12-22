@@ -62,8 +62,7 @@ Michal Szanecki (2023)
 
 10: cosmological Redshift
 
-11: <code>f_sc</code>, covering fraction between 0 and 1, where:
-* 0: only seed photons
-* 1: comptonized photons (including direct seed photons passing through the corona)
-* -1: pure comptonized photons (seed photons traversing the medium excluded)
+11: <code>f_sc</code>, covering fraction
+* if <code>f_sc</code> between 0 and 1: returning <code>(1-f_sc)\*seed+f_sc\*comptonized</code> => 0: only seed photons; 1: comptonized photons (including direct seed photons passing through the corona)
+* if <code>f_sc<0</code>: pure comptonized photons (seed photons traversing the medium excluded): returning <code>|f_sc|\*comptonized</code>
 
