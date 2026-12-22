@@ -56,7 +56,7 @@ Michal Szanecki (2023)
 
 7: <code>H/R</code> for cylinder geometry only
 
-8: <code>cosIncl</code>, cosine of inclination angle (<code>if < 0</code> then only black body) 
+8: <code>cosIncl</code>, cosine of inclination angle (<code>if < 0</code> then only seed photons traversing the medium) 
 
 9: <code>cov_fac</code>, covering factor of cold clouds; <code>if geom=+/- 4,5</code> then <code>cov_fac</code> is dummy
 
