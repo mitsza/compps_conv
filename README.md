@@ -64,5 +64,6 @@ Michal Szanecki (2023)
 
 11: <code>f_sc</code>, covering fraction between 0 and 1, where:
 * 0: only seed photons
-* 1: only comptonized photons
+* 1: comptonized photons (including direct seed photons passing through the corona)
+* -1: pure comptonized photons (seed photons traversing the medium excluded)
 
